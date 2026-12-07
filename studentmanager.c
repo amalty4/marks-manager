@@ -13,11 +13,17 @@ int main() {
     printf("Enter student name: ");
     scanf("%19s", s.name);
 
-    printf("Enter marks of 5 subjects:\n");
+    printf("Enter marks of 5 subjects (0-100):\n");
     s.total = 0;
     for (int i = 0; i < 5; i++) {
-        printf("Subject %d: ", i + 1);
-        scanf("%d", &s.marks[i]);
+        do {
+            printf("Subject %d: ", i + 1);
+            scanf("%d", &s.marks[i]);
+            if (s.marks[i] < 0 || s.marks[i] > 100) {
+                printf("Marks must be between 0 and 100. Try again.\n");
+            }
+        } while (s.marks[i] < 0 || s.marks[i] > 100);
+
         s.total += s.marks[i];
     }
 
