@@ -44,8 +44,8 @@ int main() {
         printf("Marks in subject %d: %d\n", i + 1, s.marks[i]);
     }
     printf("Total: %d\n", s.total);
-
-    printf("Average Marks: %.2f\n", s.average);
+    printf("Average: %.2f\n", s.average);
+    printf("Grade: %c\n", grade);
     printf("Highest: %d\n", highest);
     printf("Lowest: %d\n", lowest);
     printf("Grade: %c\n", grade);
