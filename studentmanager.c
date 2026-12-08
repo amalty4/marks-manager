@@ -30,15 +30,21 @@ int main() {
 
     s.average = s.total / 5.0;
 
+    char grade;
+    if (s.average >= 75) grade = 'A';
+    else if (s.average >= 60) grade = 'B';
+    else if (s.average >= 40) grade = 'C';
+    else grade = 'F';
 
+                                     
     printf("\n----Result----\n");
     printf("Name: %s\n", s.name);
     for (int i = 0; i < 5; i++) {
         printf("Marks in subject %d: %d\n", i + 1, s.marks[i]);
     }
     printf("Total: %d\n", s.total);
-    printf("Avg: %.2f\n", s.average);
-
+    printf("Average: %.2f\n", s.average);
+    printf("Grade: %c\n", grade);
 
     return 0;
 }
