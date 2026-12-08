@@ -10,6 +10,7 @@ struct studentdetails {
 int main() {
     struct studentdetails s;
 
+    printf("=== Student Marks Management System ===\n\n");
     printf("Enter student name: ");
     scanf("%19s", s.name);
 
@@ -29,6 +30,7 @@ int main() {
 
     s.average = s.total / 5.0;
 
+
     printf("\n----Result----\n");
     printf("Name: %s\n", s.name);
     for (int i = 0; i < 5; i++) {
@@ -36,6 +38,7 @@ int main() {
     }
     printf("Total: %d\n", s.total);
     printf("Avg: %.2f\n", s.average);
+
 
     return 0;
 }
