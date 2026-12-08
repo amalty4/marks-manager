@@ -35,7 +35,7 @@ int main() {
         printf("Marks in subject %d: %d\n", i + 1, s.marks[i]);
     }
     printf("Total: %d\n", s.total);
-    printf("Average: %.2f\n", s.average);
+    printf("Avg: %.2f\n", s.average);
 
     return 0;
 }
