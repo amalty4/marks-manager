@@ -9,6 +9,7 @@ struct studentdetails {
 
 int main() {
     struct studentdetails s;
+    printf("=== Student Marks Management System ===\n\n");
 
     printf("=== Student Marks Management System ===\n\n");
     printf("Enter student name: ");
@@ -28,7 +29,7 @@ int main() {
         s.total += s.marks[i];
     }
 
-    s.average = s.total / 5.0;
+    s.average = s.total/5;
 
     char grade;
     if (s.average >= 75) grade = 'A';
@@ -36,12 +37,7 @@ int main() {
     else if (s.average >= 40) grade = 'C';
     else grade = 'F';
 
-                                     
-    int highest = s.marks[0], lowest = s.marks[0];
-    for (int i = 1; i < 5; i++) {
-        if (s.marks[i] > highest) highest = s.marks[i];
-        if (s.marks[i] < lowest) lowest = s.marks[i];
-    }
+
     printf("\n----Result----\n");
     printf("Name: %s\n", s.name);
     for (int i = 0; i < 5; i++) {
@@ -50,10 +46,11 @@ int main() {
     printf("Total: %d\n", s.total);
     printf("Average: %.2f\n", s.average);
     printf("Grade: %c\n", grade);
-
     printf("Highest: %d\n", highest);
     printf("Lowest: %d\n", lowest);
+    printf("Grade: %c\n", grade);
+
     return 0;
 }
-//add grade calculation
+// TODO: add grade calculation
 
