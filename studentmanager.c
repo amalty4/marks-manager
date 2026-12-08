@@ -29,6 +29,12 @@ int main() {
 
     s.average = s.total / 5.0;
 
+    int highest = s.marks[0], lowest = s.marks[0];
+    for (int i = 1; i < 5; i++) {
+        if (s.marks[i] > highest) highest = s.marks[i];
+        if (s.marks[i] < lowest) lowest = s.marks[i];
+    }
+
     printf("\n----Result----\n");
     printf("Name: %s\n", s.name);
     for (int i = 0; i < 5; i++) {
@@ -37,6 +43,8 @@ int main() {
     printf("Total: %d\n", s.total);
     printf("Average: %.2f\n", s.average);
 
+    printf("Highest: %d\n", highest);
+    printf("Lowest: %d\n", lowest);
     return 0;
 }
 //add grade calculation
