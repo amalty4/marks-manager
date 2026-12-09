@@ -38,7 +38,7 @@ int main() {
     else grade = 'F';
 
 
-    printf("\n----Result----\n");
+    printf("\n---- Result ----\n");
     printf("Name: %s\n", s.name);
     for (int i = 0; i < 5; i++) {
         printf("Marks in subject %d: %d\n", i + 1, s.marks[i]);
