@@ -29,7 +29,7 @@ int main() {
         s.total += s.marks[i];
     }
 
-    s.average = s.total/4;
+    s.average = s.total/5;
 
     char grade;
     if (s.average >= 75) grade = 'A';
